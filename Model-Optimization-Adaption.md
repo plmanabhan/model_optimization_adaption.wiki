@@ -1,7 +1,7 @@
 Model Optimization Adaption:
 ***
 * Prompt-tuning: This is a lightweight alternative to fine-tuning where instead of updating the entire model, only a small set of task-specific "soft prompts" are learned.
-> https://heidloff.net/article/introduction-to-prompt-tuning/
+> > https://heidloff.net/article/introduction-to-prompt-tuning/
 * In-context learning: This involves using prompt engineering techniques to provide examples within the context window, allowing the model to adapt to new tasks without changing its parameters.
 * RAG with prompt engineering: Combining retrieval-augmented generation with carefully crafted prompts to guide the model in using the retrieved information effectively
 * Fine-tuned RAG: Fine-tuning a language model specifically for the retrieval and generation tasks in a RAG system.
