@@ -1,9 +1,9 @@
 Model Optimization Adaption:
 ***
 * Prompt-tuning: This is a lightweight alternative to fine-tuning where instead of updating the entire model, only a small set of task-specific "soft prompts" are learned.
-* https://heidloff.net/article/introduction-to-prompt-tuning/
-* https://huggingface.co/docs/peft/main/en/task_guides/clm-prompt-tuning
-* https://cobusgreyling.medium.com/prompt-tuning-hard-prompts-soft-prompts-49740de6c64c
+> * https://heidloff.net/article/introduction-to-prompt-tuning/
+> * https://huggingface.co/docs/peft/main/en/task_guides/clm-prompt-tuning
+> * https://cobusgreyling.medium.com/prompt-tuning-hard-prompts-soft-prompts-49740de6c64c
 
 * In-context learning: This involves using prompt engineering techniques to provide examples within the context window, allowing the model to adapt to new tasks without changing its parameters.
 * RAG with prompt engineering: Combining retrieval-augmented generation with carefully crafted prompts to guide the model in using the retrieved information effectively
