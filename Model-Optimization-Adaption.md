@@ -1,7 +1,7 @@
 Model Optimization Adaption:
 ***
 * Prompt-tuning: This is a lightweight alternative to fine-tuning where instead of updating the entire model, only a small set of task-specific "soft prompts" are learned.
-> https://heidloff.net/article/introduction-to-prompt-tuning/
+> https://heidloff.net/article/introduction-to-prompt-tuning/ 
 > https://huggingface.co/docs/peft/main/en/task_guides/clm-prompt-tuning
 > https://cobusgreyling.medium.com/prompt-tuning-hard-prompts-soft-prompts-49740de6c64c
 
